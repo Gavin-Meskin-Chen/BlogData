@@ -1,6 +1,6 @@
 {
   "name": "cansin-blogdata",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "description": "cansin blog static files",
   "main": "index.js",
   "scripts": {
